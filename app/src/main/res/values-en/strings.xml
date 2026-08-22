@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">Endless Grid</string>
+    <string name="action_exit">EXIT</string>
+    <string name="menu_about">About</string>
+    <string name="score_label">Score: %1$d</string>
+    <string name="high_score_label">High Score: %1$d</string>
+    <string name="btn_start_marathon">START MARATHON</string>
+    <string name="btn_execute_status">EXECUTE (%1$d selected)</string>
+    <string name="game_over_title">Game Over!</string>
+    <string name="btn_revive_ad">Save Game (Watch Video)</string>
+    <string name="about_title">About Game</string>
+    <string name="onboarding_subtitle">Fit blocks, score combos, and master the endless marathon!</string>
+    <string name="btn_continue">CONTINUE</string>
+    <string name="version_format">Version: %1$s (%2$s)</string>
+</resources>

@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">Endless Grid</string>
+    <string name="action_exit">बाहर निकलें</string>
+    <string name="menu_about">के बारे में</string>
+    <string name="score_label">स्कोर: %1$d</string>
+    <string name="btn_start_marathon">मैराथन शुरू करें</string>
+    <string name="btn_execute_status">निष्पादित करें (%1$d चयनित)</string>
+    <string name="game_over_title">खेल समाप्त!</string>
+    <string name="btn_revive_ad">गेम बचाएं (वीडियो देखें)</string>
+    <string name="about_title">खेल के बारे में</string>
+    <string name="onboarding_subtitle">ब्लॉक फिट करें, कॉम्बो बनाएं और अंतहीन मैराथन में महारत हासिल करें!</string>
+    <string name="btn_continue">जारी रखें</string>
+    <string name="version_format">संस्करण: %1$s (%2$s)</string>
+</resources>

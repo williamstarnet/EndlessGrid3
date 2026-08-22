@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">Endless Grid</string>
+    <string name="action_exit">BEENDEN</string>
+    <string name="menu_about">Über</string>
+    <string name="score_label">Punktestand: %1$d</string>
+    <string name="btn_start_marathon">MARATHON STARTEN</string>
+    <string name="btn_execute_status">AUSFÜHREN (%1$d ausgewählt)</string>
+    <string name="game_over_title">Spiel vorbei!</string>
+    <string name="btn_revive_ad">Spiel retten (Video ansehen)</string>
+    <string name="about_title">Über das Spiel</string>
+    <string name="onboarding_subtitle">Setze Blöcke ein, erziele Combos und meistere den Endlos-Marathon!</string>
+    <string name="btn_continue">WEITER</string>
+    <string name="version_format">Version: %1$s (%2$s)</string>
+</resources>

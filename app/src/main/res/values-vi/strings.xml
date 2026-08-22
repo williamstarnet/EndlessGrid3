@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">Endless Grid</string>
+    <string name="action_exit">THOÁT</string>
+    <string name="menu_about">Giới thiệu</string>
+    <string name="score_label">Điểm: %1$d</string>
+    <string name="btn_start_marathon">BẮT ĐẦU MARATHON</string>
+    <string name="btn_execute_status">THỰC THI (Đã chọn %1$d)</string>
+    <string name="game_over_title">Trò chơi kết thúc!</string>
+    <string name="btn_revive_ad">Cứu ván chơi (Xem video)</string>
+    <string name="about_title">Về trò chơi</string>
+    <string name="onboarding_subtitle">Ghép khối, tạo combo và chinh phục marathon bất tận!</string>
+    <string name="btn_continue">TIẾP TỤC</string>
+    <string name="version_format">Phiên bản: %1$s (%2$s)</string>
+</resources>

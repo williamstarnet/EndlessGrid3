@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">Endless Grid</string>
+    <string name="action_exit">KELUAR</string>
+    <string name="menu_about">Tentang</string>
+    <string name="score_label">Skor: %1$d</string>
+    <string name="btn_start_marathon">MULAI MARATON</string>
+    <string name="btn_execute_status">EKSEKUSI (%1$d dipilih)</string>
+    <string name="game_over_title">Permainan Berakhir!</string>
+    <string name="btn_revive_ad">Simpan Game (Tonton Video)</string>
+    <string name="about_title">Tentang Game</string>
+    <string name="onboarding_subtitle">Pasang balok, raih kombo, dan kuasai maraton tanpa henti!</string>
+    <string name="btn_continue">LANJUTKAN</string>
+    <string name="version_format">Versi: %1$s (%2$s)</string>
+</resources>

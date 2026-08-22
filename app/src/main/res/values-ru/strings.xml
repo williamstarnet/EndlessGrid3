@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">Endless Grid</string>
+    <string name="action_exit">ВЫХОД</string>
+    <string name="menu_about">О приложении</string>
+    <string name="score_label">Счет: %1$d</string>
+    <string name="btn_start_marathon">НАЧАТЬ МАРАФОН</string>
+    <string name="btn_execute_status">ВЫПОЛНИТЬ (выбрано: %1$d)</string>
+    <string name="game_over_title">Игра окончена!</string>
+    <string name="btn_revive_ad">Спасти игру (Смотреть видео)</string>
+    <string name="about_title">Об игре</string>
+    <string name="onboarding_subtitle">Собирайте блоки, делайте комбо и покорите бесконечный марафон!</string>
+    <string name="btn_continue">ПРОДОЛЖИТЬ</string>
+    <string name="version_format">Версия: %1$s (%2$s)</string>
+</resources>

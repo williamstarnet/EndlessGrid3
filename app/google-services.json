@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "142453845807",
+    "project_id": "endless-grid",
+    "storage_bucket": "endless-grid.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:142453845807:android:1cb37e001c0e24d866fbda",
+        "android_client_info": {
+          "package_name": "com.bunkernode.endlessgrid"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB2p_XhOeqPb32eJ1IPfg42aGXy7Lz-BpM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
